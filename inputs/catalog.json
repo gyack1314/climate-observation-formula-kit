@@ -1,0 +1,52 @@
+{
+  "versions": {
+    "h1": {
+      "harbor.surface": [
+        "t.harbor",
+        "degC",
+        "mean"
+      ],
+      "harbor.rain": [
+        "p.harbor",
+        "mm",
+        "sum"
+      ]
+    },
+    "h2": {
+      "harbor.surface_new": [
+        "t.harbor",
+        "K",
+        "mean"
+      ],
+      "harbor.rain": [
+        "p.harbor",
+        "mm",
+        "sum"
+      ]
+    },
+    "h3": {
+      "harbor.surface": [
+        "t.harbor",
+        "degC",
+        "instant"
+      ],
+      "harbor.rain": [
+        "p.harbor",
+        "mm",
+        "sum"
+      ]
+    },
+    "s1": {
+      "shelf.surface": [
+        "t.shelf",
+        "K",
+        "mean"
+      ]
+    }
+  },
+  "catalog_columns": [
+    "field_id",
+    "unit",
+    "support"
+  ]
+}

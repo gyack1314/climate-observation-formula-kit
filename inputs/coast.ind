@@ -1,0 +1,7 @@
+source pier = harbor.surface
+source outer = shelf.surface
+let start = period.start
+let end = period.end
+metric contrast = mean(pier, start, end) - mean(outer, start, end)
+metric warming = if @contrast > 0 dC then @contrast else 0 dC
+metric snapshot = pier

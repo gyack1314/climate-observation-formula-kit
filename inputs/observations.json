@@ -1,0 +1,131 @@
+[
+  {
+    "record_id": "ha",
+    "revision": 1,
+    "source_version": "h1",
+    "field_id": "t.harbor",
+    "region": "inlet",
+    "interval": [
+      0,
+      3
+    ],
+    "reading": "20"
+  },
+  {
+    "record_id": "hb",
+    "revision": 1,
+    "source_version": "h1",
+    "field_id": "t.harbor",
+    "region": "inlet",
+    "interval": [
+      3,
+      8
+    ],
+    "reading": "21"
+  },
+  {
+    "record_id": "ha",
+    "revision": 2,
+    "source_version": "h2",
+    "field_id": "t.harbor",
+    "region": "inlet",
+    "interval": [
+      0,
+      3
+    ],
+    "reading": "295.15"
+  },
+  {
+    "record_id": "hb",
+    "revision": 2,
+    "source_version": "h2",
+    "field_id": "t.harbor",
+    "region": "inlet",
+    "interval": [
+      3,
+      8
+    ],
+    "reading": "294.15"
+  },
+  {
+    "record_id": "hc",
+    "revision": 1,
+    "source_version": "h3",
+    "field_id": "t.harbor",
+    "region": "inlet",
+    "at": 4,
+    "reading": "30"
+  },
+  {
+    "record_id": "sa",
+    "revision": 1,
+    "source_version": "s1",
+    "field_id": "t.shelf",
+    "region": "inlet",
+    "interval": [
+      0,
+      4
+    ],
+    "reading": "292.15"
+  },
+  {
+    "record_id": "sb",
+    "revision": 1,
+    "source_version": "s1",
+    "field_id": "t.shelf",
+    "region": "inlet",
+    "interval": [
+      4,
+      8
+    ],
+    "reading": "291.15"
+  },
+  {
+    "record_id": "sc",
+    "revision": 1,
+    "source_version": "s1",
+    "field_id": "t.shelf",
+    "region": "inlet",
+    "interval": [
+      8,
+      12
+    ],
+    "reading": null
+  },
+  {
+    "record_id": "pa",
+    "revision": 1,
+    "source_version": "h1",
+    "field_id": "p.harbor",
+    "region": "inlet",
+    "interval": [
+      0,
+      4
+    ],
+    "reading": "0"
+  },
+  {
+    "record_id": "pb",
+    "revision": 1,
+    "source_version": "h1",
+    "field_id": "p.harbor",
+    "region": "inlet",
+    "interval": [
+      4,
+      8
+    ],
+    "reading": "12"
+  },
+  {
+    "record_id": "pd",
+    "revision": 1,
+    "source_version": "h1",
+    "field_id": "p.harbor",
+    "region": "inlet",
+    "interval": [
+      6,
+      9
+    ],
+    "reading": "10"
+  }
+]

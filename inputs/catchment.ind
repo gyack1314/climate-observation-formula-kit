@@ -1,0 +1,3 @@
+source gauge = harbor.rain
+metric amount = sum(gauge, period.start, period.end)
+metric wet = @amount > 0 mm

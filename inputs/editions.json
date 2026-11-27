@@ -1,0 +1,52 @@
+{
+  "signed_input": {
+    "edition": "spring",
+    "territory": "inlet",
+    "period": [
+      0,
+      8
+    ],
+    "sources": [
+      "h1",
+      "s1"
+    ],
+    "record_uses": [
+      "ha:1",
+      "hb:1",
+      "sa:1",
+      "sb:1"
+    ]
+  },
+  "latest_inputs": [
+    {
+      "period": [
+        0,
+        8
+      ],
+      "sources": [
+        "h2",
+        "s1"
+      ]
+    },
+    {
+      "period": [
+        3,
+        8
+      ],
+      "sources": [
+        "h3",
+        "s1"
+      ]
+    },
+    {
+      "period": [
+        4,
+        12
+      ],
+      "sources": [
+        "h2",
+        "s1"
+      ]
+    }
+  ]
+}
